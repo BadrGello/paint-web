@@ -1,44 +1,34 @@
-# 🎨 Paint Application (For Programming 2 [223 CSE] Course)
+# Paint
 
-A web-based paint application built using **Spring Boot** for the backend and **React.js** for the frontend. Users can draw shapes, select, resize, copy, paste, undo/redo, and save their drawings in **XML or JSON format**.
+A drawing app in your browser. Draw with a pen or with shapes, then change, copy, undo and save your picture.
 
-## 📌 Features
-- Freehand drawing tool
-- Shape selection and resizing
-- Undo/Redo functionality
-- Copy and paste shapes
-- Color fill for shapes
-- Save/load drawings in **XML or JSON**
-- Delete shapes
+![The paint app](images/paint-web.jpg)
 
-## 🛠️ Design Patterns Used
-### 1️⃣ Factory Design Pattern
-Used to create different shapes dynamically. A `ShapeFactory` class generates the appropriate shape based on user input.
+- Pen, line, square, rectangle, circle, ellipse and triangle
+- Pick colours and line width, and fill shapes
+- Select, copy, paste and delete
+- Undo and redo
+- Save your drawing as XML or JSON and open it again later
 
-### 2️⃣ Prototype Design Pattern
-Implemented for **copy-paste functionality**. Shapes are cloned using a prototype object, ensuring all properties are correctly assigned.
+The backend is Java with Spring Boot. It keeps track of the shapes. The frontend is React with Konva.
 
-## 🚀 How to Run the Project
+## Run it
 
-### Backend (Spring Boot)
-1. Open the `Paint_Backend` folder in **IntelliJ IDEA** or any Java IDE.
-2. Run `PaintBackendApplication.java`.
+You need Java 17 or newer and Node.js. Start both parts, each in its own terminal:
 
-### Frontend (React.js)
-1. Open the `paint-frontend` folder in **Visual Studio Code** or any code editor.
-2. Open the terminal and run:
-   ```sh
-   npm install
-   npm run dev
-3. The frontend will be accessible at http://localhost:5173/.
-   ⚠️ Note: If you refresh the frontend, restart the backend as well.
+```bash
+cd Paint_Backend
+./mvnw spring-boot:run
+```
 
-## 📷 UI Snapshots
-![image](https://github.com/user-attachments/assets/15dc5010-679c-448d-a0c5-8ccfbea4c85b)
-Credit: Nour 
+```bash
+cd Paint_Frontend
+npm install
+npm run dev
+```
 
-## 📘 Contributors
-- Badr Elsayed
-- Adham Anas
-- Nour Khaled Mohamed
-- Ali El-Deen Maher
+Then open http://localhost:5173.
+
+## Made by
+
+Badr Elsayed, Adham Anas, Nour Khaled and Ali El-Deen Maher, for a programming course at Alexandria University.
